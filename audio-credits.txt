@@ -1,0 +1,14 @@
+# 音频来源与循环
+
+新增音效素材在作者页面均标为 CC0，使用前已剪辑或混音：
+
+| 文件 | 原素材 |
+| --- | --- |
+| water.mp3 | [yurkobb：落水录音](https://freesound.org/people/yurkobb/sounds/280219/) |
+| ice.mp3 | [Anthousai：踩冰录音](https://freesound.org/people/Anthousai/sounds/405635/) |
+| slide.mp3 | [LPA134：鞋底动静](https://freesound.org/people/LPA134/sounds/329514/)；[Nox_Sound：衣料](https://freesound.org/people/Nox_Sound/sounds/495390/) |
+| jet-warning.mp3 / jet-burst.mp3 | [GammaGool：小阀](https://freesound.org/people/GammaGool/sounds/730488/)；[wavecal22：气流](https://freesound.org/people/wavecal22/sounds/753127/) |
+| totem.mp3 | [Rimych：铜钵](https://freesound.org/people/Rimych/sounds/616335/)；[LilMati：Dark Spell Rise](https://freesound.org/people/LilMati/sounds/657541/) |
+| coin.mp3 | [StarNinjas：12 Coin Sound Effects](https://opengameart.org/node/123368)；[Gem collect SFX](https://opengameart.org/content/gem-collect-sfx) |
+
+新增 BGM 由项目作者提供。经典模式原曲未替换。月雅、云端、极光与通用曲使用完整循环文件；极地冰港开场只播放一次，使用 48 kHz 解码时间轴上的循环区间 `[1981444, 2819262)`（41.280083333–58.734625 秒）。该时间由播放器设置，不依赖音频标签。
